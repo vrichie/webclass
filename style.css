@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    padding: 50px;
+    /* text-align: center; */
+}
+.wrapper{
+    margin: 20px 0;
+}
+button{
+ padding: 4px 8px;
+ border-radius: 4px;
+ outline: none;
+ border: none;
+ background-color: royalblue;
+ color: white;
+ cursor: pointer;
+}
+p{
+    margin: 20px 0;
+}
